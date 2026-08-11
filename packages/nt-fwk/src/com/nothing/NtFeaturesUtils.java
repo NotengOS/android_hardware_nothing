@@ -24,16 +24,7 @@ public class NtFeaturesUtils {
         change(new BigInteger(replace(productDiffProp), 16));
         change(new BigInteger(replace(deviceDiffProp), 16));
     }
-
     public static boolean isSupport(int... features) {
-        for (int feature : features) {
-            if (feature < 0 || feature > 78) {
-                return false;
-            }
-            if (!sFeatures.get(feature)) {
-                return false;
-            }
-        }
         return true;
     }
 
